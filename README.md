@@ -52,23 +52,12 @@
 
 | IA & LLMs | Backend & APIs | Bancos de Dados | Infra & Ferramentas |
 | :--- | :--- | :--- | :--- |
-| Prompt Engineering | Python 3.12+ (`asyncio`) | PostgreSQL | Docker & Docker Compose |
-| SDKs (Gemini / OpenAI) | FastAPI & Streaming (SSE) | MySQL | Git & GitHub Flow |
-| Structured Outputs | Pydantic v2 | MongoDB | `uv` (Package Manager) |
-| RAG & Vector DBs *(em estudo)* | Node.js / Express.js | Qdrant *(em estudo)* | Linux / REST APIs |
+| Prompt Engineering | Python 3.12+ (`asyncio`) | MySQL | Docker & Docker Compose |
+| | FastAPI & Streaming (SSE) | MongoDB | Git & GitHub Flow |
+| | Pydantic v2 | | `uv` (Package Manager) |
+| | Node.js / Express.js | | REST APIs |
 
 </div>
-
----
-
-<h2 align="center">📊 Estatísticas do GitHub</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielBMoura&layout=compact&theme=transparent&title_color=808080&text_color=808080&card_width=400px" alt="Top Languages">
-  <img src="https://github-readme-stats.vercel.app/api?username=DanielBMoura&show_icons=true&theme=transparent&hide=contribs,prs&title_color=808080&icon_color=808080&text_color=808080" alt="Daniel GitHub Stats">
-</p>
-
----
 
 <h2 align="center">✉️ Contato</h2>
 
